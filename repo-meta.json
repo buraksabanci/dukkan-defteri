@@ -1,0 +1,5 @@
+{
+  "description": "Pocket ledger for a small machining workshop: stock, credit (veresiye), cash, customer balances, Excel import/export and backups. Expo / React Native, strict TypeScript, decimal.js money math, Android and web.",
+  "topics": ["react-native", "expo", "typescript", "accounting", "decimal-js", "expo-router", "excel", "turkish"],
+  "homepage": "https://buraksabanci.pages.dev/demo/muhasebe/"
+}
